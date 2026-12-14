@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the study listed here."
+title: "Statistical inference and shot allocation in semiparametric quantum regression"
+type: software
+authors:
+  - family-names: Hosseini
+    given-names: Fatemeh
+    email: fatemeh.hoseini@semnan.ac.ir
+    affiliation: Semnan University
+  - family-names: Karimi
+    given-names: Omid
+    affiliation: Semnan University
